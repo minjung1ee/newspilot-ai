@@ -1,0 +1,35 @@
+{
+  "name": "newspilot-ai",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "collect:news": "node scripts/collect-naver-news.mjs",
+    "collect:news:once": "node scripts/collect-naver-news.mjs --once",
+    "crawl:naver": "node scripts/crawl-naver-news.mjs",
+    "crawl:naver:once": "node scripts/crawl-naver-news.mjs --once"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.101.4",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@vitejs/plugin-react": "latest",
+    "firebase": "^12.17.1",
+    "firebase-admin": "^14.2.0",
+    "openai": "^7.4.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "^7.0.2",
+    "vite": "latest",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "sass-embedded": "^1.100.0"
+  }
+}

@@ -1,0 +1,129 @@
+.article-list {
+  display: grid;
+  gap: 12px;
+}
+
+.article-row,
+.empty-state {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 8px 30px rgba(20, 23, 26, 0.04);
+}
+
+.article-row {
+  padding: 0;
+  overflow: hidden;
+}
+
+.article-row.active {
+  border-color: var(--accent);
+}
+
+.article-row > button {
+  display: grid;
+  gap: 10px;
+  width: 100%;
+  padding: 18px;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  text-align: left;
+}
+
+.row-topline,
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.row-topline {
+  justify-content: space-between;
+}
+
+.row-topline span {
+  padding: 6px 8px;
+  border-radius: 7px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.row-topline small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.article-row h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.article-row p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.keyword-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.keyword-row em {
+  padding: 6px 8px;
+  border-radius: 7px;
+  color: #30363d;
+  background: var(--surface-soft);
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 850;
+}
+
+.row-actions {
+  padding: 12px 18px 16px;
+  border-top: 1px solid var(--line);
+}
+
+.row-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+  background: #fff;
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.empty-state {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.empty-state svg {
+  width: 34px;
+  height: 34px;
+  color: var(--muted);
+}
+
+.empty-state h2,
+.empty-state p {
+  margin: 0;
+}
+
